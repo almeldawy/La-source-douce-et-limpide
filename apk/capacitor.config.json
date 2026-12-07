@@ -1,0 +1,9 @@
+{
+  "appId": "fr.almeldawy.mawrid",
+  "appName": "La source limpide",
+  "webDir": "www",
+  "android": {
+    "adjustMarginsForEdgeToEdge": "force",
+    "backgroundColor": "#f7f3ea"
+  }
+}
