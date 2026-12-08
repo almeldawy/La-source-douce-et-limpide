@@ -2,7 +2,15 @@
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>La source douce et limpide</title>
 <link rel="stylesheet" href="fonts/fonts.css">
-<link rel="stylesheet" href="style.css"></head><body>
+<link rel="stylesheet" href="style.css"><link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="theme-color" content="#1f4f6b">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Source limpide">
+<link rel="stylesheet" href="pwa.css">
+</head><body>
 <div class="layout"><nav id="side" aria-label="Sommaire"></nav>
 <main data-ch="0">
 <section class="hero">
@@ -12,10 +20,13 @@
 <a class="btn" id="go" href="muqaddima.html">Commencer la lecture</a>
 <div class="gp"><div class="bar"><i id="gbar"></i></div><span id="gtxt"></span></div>
 </section>
+<div class="pwa-box"><button type="button" class="pwa-install" hidden>⤓ Installer l'application</button><p class="pwa-status" role="status" hidden></p><div class="pwa-help" hidden></div></div>
+
 <h2>Présentation</h2>
 <p>Ouvrage de méthodologie (<em>manhaj</em>) préfacé par le Cheikh Ṣāliḥ ibn Fawzān al-Fawzān et par le Cheikh Rabīʿ ibn Hādī al-Madkhalī. L’auteur y expose les points sur lesquels certains groupes contemporains ont contredit les gens de la Sunna et de la Communauté.</p>
 <p>La traduction française est désormais complète : préambule, treize chapitres et conclusion. Les versets, hadiths, paroles des Salaf et poèmes sont donnés en arabe vocalisé, suivis de leur traduction ; les notes de bas de page de l’édition arabe sont reprises, et les remarques du traducteur sont signalées par « N.d.T. ».</p>
 <h2>Sommaire</h2>
 <div id="sommaire"></div>
 </main></div>
-<script src="site.js"></script></body></html>
+<script src="site.js"></script><script src="pwa.js"></script>
+</body></html>
